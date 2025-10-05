@@ -1,0 +1,96 @@
+{
+  LinearLayout,
+  orientation="vertical",
+  layout_width="-1",
+  layout_height="-1",
+  backgroundColor=surfaceColor,
+  fitsSystemWindows=true,
+  {
+    CoordinatorLayout,
+    layout_width="-1",
+    layout_weight="1",
+    {
+      AppBarLayout,
+      layout_height="-2",
+      layout_width="-1",
+      {
+        MaterialToolbar,
+        id="toolbar",
+        layout_width="-1",
+        layout_height="-2",
+        layout_scrollFlags=0,
+      },
+    },
+
+    {
+      FrameLayout,
+      layout_width="-1",
+      layout_height="-1",
+      layout_behavior="appbar_scrolling_view_behavior",
+      {
+        ImageView,
+        layout_width="-1",
+        layout_height="-1",
+        id="backgroundImage",
+        scaleType="centerCrop",
+      },
+      {
+        LinearLayout,
+        id="subRoot",
+        layout_width="-1",
+        layout_height="-1",
+        --backgroundColor=surfaceColor-0x1F000000,
+        {
+          NavigationView,--横屏时展示
+          layout_width="250dp",
+          id="slideNav",
+          layout_height="fill",
+        },
+        {
+          FrameLayout,
+          layout_width="-1",
+          layout_height="-1",
+          {
+            ViewPager,
+            id="vpg",
+            layout_width="-1",
+            layout_height="-1",
+            pagesWithTitle={
+              {
+                "layout/page_home",
+                "layout/page_ranking",
+                "layout/page_user"
+              },
+              {
+                "主页",
+                "排行",
+                "我的"
+              }
+            },
+          },
+         
+        },
+      },
+
+    },
+
+
+    {
+      ExtendedFloatingActionButton,
+      id="fab",
+      text="抽取",
+      icon=getFileDrawable("ic_playing_cards"),
+      layout_margin="16dp",
+      layout_gravity="bottom|end",
+    },
+  },
+
+  {
+    BottomNavigationView,
+    id="bottomNav",
+    layout_width="-1",
+    layout_height="-2",
+    layout_gravity="bottom",
+    labelVisibilityMode=0,
+  },
+}

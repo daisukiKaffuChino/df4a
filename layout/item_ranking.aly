@@ -1,0 +1,25 @@
+{
+  LinearLayout,
+  orientation="vertical",
+  layout_width="-1",
+  layout_height="-2",
+  paddingStart="16dp",
+  paddingEnd="16dp",
+  paddingTop="16dp",
+  --paddingBottom="8dp",
+  {
+    TextView,
+    layout_width="-1",
+    id="title",
+    textSize="16sp",
+    textStyle="bold",
+    textColor=primaryColor,
+  },
+  {
+    ChipGroup,
+    id="container",
+    layout_width="-1",
+    layout_height="-2",
+    layout_marginTop="4dp",
+  },
+}

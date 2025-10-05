@@ -1,0 +1,49 @@
+{
+  LinearLayout,
+  orientation="vertical",
+  layout_width="-1",
+  layout_height="-1",
+  backgroundColor=surfaceColor,
+  fitsSystemWindows=true,
+  {
+    MaterialToolbar,
+    id="toolbar",
+    layout_width="-1",
+    layout_height="68dp",
+  },
+  {
+    FrameLayout,
+    layout_width="fill",
+    layout_height="fill",
+    {
+      LinearLayout,
+      id="content",
+      layout_width="fill",
+      layout_height="fill",
+      visibility=8,
+
+      "layout.page_user",
+
+    },
+
+    {
+      CircularProgressIndicator,
+      id="progress",
+      layout_gravity="center",
+      indeterminate=true,
+      indicatorSize=dp2px(36),
+      trackCornerRadius="4dp",
+      layout_marginBottom="32dp",
+    },
+    {
+      TextView,
+      --MaterialButton,
+      --icon=getFileDrawable("ic_refresh"),
+      text="出错啦",
+      id="reloadBtn",
+      layout_gravity="center",
+      layout_marginBottom="32dp",
+      visibility=8,
+    },
+  },
+}

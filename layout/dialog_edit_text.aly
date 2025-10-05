@@ -1,0 +1,20 @@
+{
+  LinearLayout,
+  paddingStart="16dp",
+  paddingEnd="16dp",
+  paddingTop="16dp",
+  paddingBottom="4dp",
+  layout_width="-1",
+  {
+    OutlinedInputLayout,
+    layout_width = "-1",
+    boxStrokeColor=primaryColor,
+    boxCornerRadii={dp2px(6),dp2px(6),dp2px(6),dp2px(6)},
+    {
+      OutlinedEditText,
+      layout_width = "-1",
+      id = "dialogEdt",
+      style=MDC_R.style.Widget_Material3_TextInputEditText_OutlinedBox_Dense,
+    },
+  },
+}
